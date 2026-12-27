@@ -1,0 +1,7 @@
+order_id,customer,city,amount,order_date
+1,Asha,Delhi,500,2026-12-01
+2,Rahul,Mumbai,750,2026-12-02
+3,,Delhi,300,2026-12-03
+2,Rahul,Mumbai,750,2026-12-02
+4,Meena,,900,2026-12-04
+5,Kiran,Pune,,2026-12-05
